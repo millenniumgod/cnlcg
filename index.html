@@ -998,7 +998,6 @@
     line-height: 1.8;
   }
 
-  /* ── SERVICE DETAIL PAGES ─────────────── */
   .svc-detail-hero {
     position: relative;
     height: 380px;
@@ -1464,7 +1463,7 @@
         <a onclick="showPage('svc-salary')">Salary Management Consulting</a>
       </div>
     </li>
-    <li><a onclick="showPage('column')" id="nav-column">Column</a></li>
+    <li><a href="column.html" id="nav-column">Column</a></li>
     <li><a onclick="showPage('clients')" id="nav-clients">Clients</a></li>
     <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
   </ul>
@@ -1771,143 +1770,6 @@
 </div>
 
 <!-- ══════════════════════════════════════
-     COLUMN PAGE
-══════════════════════════════════════ -->
-<div class="page" id="page-column">
-  <div class="page-hero">
-    <h1 class="page-hero-title">Column</h1>
-  </div>
-  <div class="column-content">
-    <div class="section-header" style="text-align:left;margin-bottom:48px;">
-      <p style="font-size:14px;color:#777;">HR, 노무, 조직 관련 전문 컬럼을 제공합니다.</p>
-    </div>
-    <div class="column-grid">
-      <div class="column-card">
-        <div class="column-card-header">
-          <div class="column-card-cat">HR Consulting</div>
-        </div>
-        <div class="column-card-body">
-          <div class="column-card-title">직무분석, 왜 중요한가?</div>
-          <div class="column-card-excerpt">조직의 효율성을 높이기 위한 직무분석의 핵심 방법론을 소개합니다.</div>
-        </div>
-      </div>
-      <div class="column-card">
-        <div class="column-card-header">
-          <div class="column-card-cat">Labor</div>
-        </div>
-        <div class="column-card-body">
-          <div class="column-card-title">중대재해처벌법 대응 전략</div>
-          <div class="column-card-excerpt">중대재해처벌법 시행 이후 기업이 알아야 할 핵심 대응 방안을 정리했습니다.</div>
-        </div>
-      </div>
-      <div class="column-card">
-        <div class="column-card-header">
-          <div class="column-card-cat">ESG</div>
-        </div>
-        <div class="column-card-body">
-          <div class="column-card-title">ESG 경영, 어디서부터 시작할까?</div>
-          <div class="column-card-excerpt">ESG 경영 도입을 위한 단계별 접근 방법과 실무 사례를 공유합니다.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════
-     CLIENTS PAGE
-══════════════════════════════════════ -->
-<div class="page" id="page-clients">
-  <div class="page-hero">
-    <h1 class="page-hero-title">Clients</h1>
-  </div>
-  <div class="clients-content">
-    <p class="clients-intro">
-      CNL 컨설팅 그룹은 대기업, 중견기업, 중소기업, 공공기관 등 다양한 규모와 업종의 기업들과 함께 일해왔습니다.
-    </p>
-    <div class="clients-grid">
-      <div class="client-cell">대기업</div>
-      <div class="client-cell">중견기업</div>
-      <div class="client-cell">중소기업</div>
-      <div class="client-cell">공공기관</div>
-      <div class="client-cell">제조업</div>
-      <div class="client-cell">서비스업</div>
-      <div class="client-cell">IT / 테크</div>
-      <div class="client-cell">금융</div>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════════
-     CONTACT PAGE
-══════════════════════════════════════ -->
-<div class="page" id="page-contact">
-  <div class="page-hero">
-    <h1 class="page-hero-title">Contact</h1>
-  </div>
-  <div class="contact-layout">
-    <div class="contact-info-block">
-      <span class="contact-info-tag">Get in Touch</span>
-      <div class="contact-info-title">함께 성장하는<br>파트너가 되겠습니다</div>
-      <div class="contact-detail">
-        <div class="contact-detail-label">주소</div>
-        <div class="contact-detail-value">서울시 송파구 법원로 11길 25. A동 417호<br>(문정동, H비즈니스파크)</div>
-      </div>
-      <div class="contact-detail">
-        <div class="contact-detail-label">이메일</div>
-        <div class="contact-detail-value"><a href="/cdn-cgi/l/email-protection#593a37353a3e193a37353a3e773a3677322b"><span class="__cf_email__" data-cfemail="294a47454a4e694a47454a4e074a4607425b">[email&#160;protected]</span></a></div>
-      </div>
-      <div class="contact-detail">
-        <div class="contact-detail-label">전화</div>
-        <div class="contact-detail-value">02-2135-9391~2</div>
-      </div>
-      <div class="hours-block">
-        <div class="hours-title">영업시간</div>
-        <div class="hours-text">
-          월 - 금: 오전 9시 - 오후 6시<br>
-          토, 일요일, 공휴일: 휴무
-        </div>
-      </div>
-    </div>
-
-    <div class="contact-form-wrap">
-      <div class="form-title">문의하기</div>
-      <div class="form-row">
-        <div class="form-group">
-          <label>이름</label>
-          <input type="text" placeholder="홍길동">
-        </div>
-        <div class="form-group">
-          <label>이메일</label>
-          <input type="email" placeholder="email@company.com">
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label>전화번호</label>
-          <input type="tel" placeholder="010-0000-0000">
-        </div>
-        <div class="form-group">
-          <label>주소</label>
-          <input type="text" placeholder="회사 주소">
-        </div>
-      </div>
-      <div class="form-group">
-        <label>제목</label>
-        <input type="text" placeholder="문의 제목을 입력해주세요">
-      </div>
-      <div class="form-group">
-        <label>메시지</label>
-        <textarea placeholder="문의 내용을 입력해주세요"></textarea>
-      </div>
-      <button class="btn-submit" onclick="sendForm()">
-        <span>SEND</span>
-        <span>→</span>
-      </button>
-      <div class="success-msg" id="successMsg">✓ 성공적으로 메시지가 전송되었습니다.</div>
-    </div>
-  </div>
-</div>
-
 <!-- ══════════════════════════════════════
      SVC-HR: HR CONSULTING PAGE
 ══════════════════════════════════════ -->
@@ -2369,7 +2231,7 @@
       <li><a onclick="showPage('home')">Home</a></li>
       <li><a onclick="showPage('about')">About Us</a></li>
       <li><a onclick="showPage('service')">Service</a></li>
-      <li><a onclick="showPage('column')">Column</a></li>
+      <li><a href="column.html">Column</a></li>
       <li><a onclick="showPage('clients')">Clients</a></li>
       <li><a onclick="showPage('contact')">Contact</a></li>
     </ul>
@@ -2387,9 +2249,9 @@
   </div>
 </footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-  const pages = ['home','about','director','values','service','svc-hr','svc-org','svc-esg','svc-labor','svc-lecture','svc-salary','column','clients','contact'];
-  const navMap = { home:'nav-home', about:'nav-about', director:'nav-about', values:'nav-about', service:'nav-service', 'svc-hr':'nav-service', 'svc-org':'nav-service', 'svc-esg':'nav-service', 'svc-labor':'nav-service', 'svc-lecture':'nav-service', 'svc-salary':'nav-service', column:'nav-column', clients:'nav-clients', contact:'nav-contact' };
+<script>
+  const pages = ['home','about','director','values','service','svc-hr','svc-org','svc-esg','svc-labor','svc-lecture','svc-salary','clients','contact'];
+  const navMap = { home:'nav-home', about:'nav-about', director:'nav-about', values:'nav-about', service:'nav-service', 'svc-hr':'nav-service', 'svc-org':'nav-service', 'svc-esg':'nav-service', 'svc-labor':'nav-service', 'svc-lecture':'nav-service', 'svc-salary':'nav-service', clients:'nav-clients', contact:'nav-contact' };
 
   function showPage(id) {
     pages.forEach(p => {
@@ -2400,4 +2262,31 @@
     const el = document.getElementById('page-' + id);
     if (el) {
       el.classList.add('active');
- 
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const navEl = document.getElementById(navMap[id]);
+    if (navEl) navEl.classList.add('active');
+
+    if (id === 'column') {
+      localCache = null;
+      updateAuthUI();
+      renderColList();
+    }
+  }
+
+  function sendForm() {
+    const msg = document.getElementById('successMsg');
+    msg.style.display = 'block';
+    setTimeout(() => { msg.style.display = 'none'; }, 4000);
+  }
+
+  /* ═══════════════════════════════════════
+  function sendForm() {
+    const msg = document.getElementById('successMsg');
+    msg.style.display = 'block';
+    setTimeout(() => { msg.style.display = 'none'; }, 4000);
+  }
+</script>
+</body>
+</html>
