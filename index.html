@@ -1416,7 +1416,8 @@
     .svc-back-bar { padding: 14px 24px; }
     .svc-external { padding: 60px 24px; }
   }
-</style>
+
+  @media (max-width: 900px) {
     nav { padding: 0 24px; }
     .home-stats { grid-template-columns: 1fr; padding: 40px 24px; gap: 0; }
     .home-intro { grid-template-columns: 1fr; padding: 60px 24px; gap: 40px; }
@@ -1853,7 +1854,7 @@
       </div>
       <div class="contact-detail">
         <div class="contact-detail-label">이메일</div>
-        <div class="contact-detail-value"><a href="mailto:cnlcg@cnlcg.co.kr">cnlcg@cnlcg.co.kr</a></div>
+        <div class="contact-detail-value"><a href="/cdn-cgi/l/email-protection#593a37353a3e193a37353a3e773a3677322b"><span class="__cf_email__" data-cfemail="294a47454a4e694a47454a4e074a4607425b">[email&#160;protected]</span></a></div>
       </div>
       <div class="contact-detail">
         <div class="contact-detail-label">전화</div>
@@ -2377,7 +2378,7 @@
     <h4>Contact</h4>
     <p>서울시 송파구 법원로 11길 25</p>
     <p>A동 417호 (문정동, H비즈니스파크)</p>
-    <p><a href="mailto:cnlcg@cnlcg.co.kr">cnlcg@cnlcg.co.kr</a></p>
+    <p><a href="/cdn-cgi/l/email-protection#8cefe2e0efebccefe2e0efeba2efe3a2e7fe"><span class="__cf_email__" data-cfemail="d8bbb6b4bbbf98bbb6b4bbbff6bbb7f6b3aa">[email&#160;protected]</span></a></p>
     <p>02-2135-9391~2</p>
   </div>
   <div class="footer-copyright">
@@ -2386,7 +2387,7 @@
   </div>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   const pages = ['home','about','director','values','service','svc-hr','svc-org','svc-esg','svc-labor','svc-lecture','svc-salary','column','clients','contact'];
   const navMap = { home:'nav-home', about:'nav-about', director:'nav-about', values:'nav-about', service:'nav-service', 'svc-hr':'nav-service', 'svc-org':'nav-service', 'svc-esg':'nav-service', 'svc-labor':'nav-service', 'svc-lecture':'nav-service', 'svc-salary':'nav-service', column:'nav-column', clients:'nav-clients', contact:'nav-contact' };
 
@@ -2399,18 +2400,4 @@
     const el = document.getElementById('page-' + id);
     if (el) {
       el.classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    const navEl = document.getElementById(navMap[id]);
-    if (navEl) navEl.classList.add('active');
-  }
-
-  function sendForm() {
-    const msg = document.getElementById('successMsg');
-    msg.style.display = 'block';
-    setTimeout(() => { msg.style.display = 'none'; }, 4000);
-  }
-</script>
-</body>
-</html>
+ 
